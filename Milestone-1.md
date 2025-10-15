@@ -18,7 +18,7 @@ M1 evaluates how well the team collaborates, applies good software engineering p
 We designed the core user flows on Figma, including all wireframes, mockups, and screen linkages between mockups.
 
 - **Figma version:** `M1`
-- **Access link:** [👉 View on Figma](https://www.figma.com/file/XXXXX/MyGarden-M1)
+- **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=0-1&t=IJNVtbzRuUhttoG6-1)
 - **Description:**  
   The Figma demonstrates the onboarding flow, plant catalog browsing, and camera feature for adding new plants.
 
