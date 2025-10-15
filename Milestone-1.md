@@ -94,42 +94,6 @@ All Scrum documents are provided using the official Google Sheets templates and 
 
 ---
 
-## 👨‍💻 Individual Contributions
-
-Each team member completed ≥ 2 code PRs and ≥ 2 reviews before the M1 deadline.
-
-| Member | Code PRs | Code Reviews | Example PRs |
-|---------|-----------|--------------|--------------|
-| **Noah** | 3 | 3 | [#39 – MainActivity & Navigation](https://github.com/MyGarden23/MyGarden/pull/39) |
-| **Simon** | 2 | 2 | [#42 – Firestore Auth Integration](https://github.com/MyGarden23/MyGarden/pull/42) |
-| **Ulysse** | 2 | 3 | [#37 – Sign-In UI update](https://github.com/MyGarden23/MyGarden/pull/37) |
-| **Fabio** | 2 | 2 | [#40 – Navigation Fixes](https://github.com/MyGarden23/MyGarden/pull/40) |
-| **Adrien** | 2 | 2 | [#45 – Camera Integration](https://github.com/MyGarden23/MyGarden/pull/45) |
-| **Matteo M** | 2 | 2 | [#46 – Plant Screen](https://github.com/MyGarden23/MyGarden/pull/46) |
-| **Loann** | 2 | 3 | [#41 – Local Repository](https://github.com/MyGarden23/MyGarden/pull/41) |
-| **Matteo O** | 2 | 2 | [#43 – Theme and Figma Integration](https://github.com/MyGarden23/MyGarden/pull/43) |
-
----
-
-## 📊 Grading Components (for clarity)
-
-**Team (100%)**
-- Implementation (APK, CI, Tests): 40%  
-- Product & Sprint Backlogs: 20%  
-- Figma: 15%  
-- Architecture: 15%  
-- Scrum Docs: 10%
-
-**Individual (100%)**
-- Code PR Quality: 30%  
-- # of PRs (≥ 2): 10%  
-- Code Review Quality: 10%  
-- # of Reviews (≥ 2): 10%  
-- Individual Retrospective: 10%  
-- Participation: 10%  
-- Responsibility: 20%
-
----
 
 ## 🧠 Lessons & Next Steps
 
