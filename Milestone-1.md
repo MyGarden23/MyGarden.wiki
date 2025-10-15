@@ -27,15 +27,10 @@ We designed the core user flows on Figma, including all wireframes, mockups, and
 ## 🏗️ Architecture Diagram
 
 Our architecture follows the [Android App Architecture Guide](https://developer.android.com/topic/architecture/intro).  
-We used Excalidraw to represent the layers (View, Data, and optional Domain) and their dependencies.
-
-- **Diagram link:** [👉 View Architecture Diagram](https://excalidraw.com/#json=XXXXX)
-- **Source file:** `architecture_m1.excalidraw`
-
+We used Figma to represent the layers (View, Data, and optional Domain) and their dependencies.
 
 - **Preview:**
-<img width="1600" height="1094" alt="sample-schematic-diagram-features" src="https://github.com/user-attachments/assets/4204726f-ff75-4a24-8660-df666076ea75" />
-  ![Architecture Diagram](../assets/architecture_diagram.png)
+<img width="363" height="136" alt="image" src="https://github.com/user-attachments/assets/28d1d744-a48c-4441-ab5b-ec5a5c5c0045" />
 
 **Layer breakdown:**
 - **View Layer:** `MainActivity`, composables (e.g. `SignInScreen`, `PlantListScreen`)
@@ -80,8 +75,7 @@ A working, stable APK is produced by CI and can be downloaded from GitHub Action
 - **Workflow Run:** [👉 M1 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/XXXXXXXX)
 - **Release branch:** `release/M1`
 - **Notes:**  
-  - The app boots correctly and includes a functional sign-in, plant list display, and photo upload flow.  
-  - Unimplemented features show a friendly “Not yet supported” Snackbar.
+  - The app boots correctly and includes a functional sign-in, plant list display, and photo upload flow.
 
 ---
 
