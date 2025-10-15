@@ -17,18 +17,3 @@ It offers a smooth experience for:
 Our goal is to combine a clean design, cloud synchronization, and ethical digital practices to promote sustainable living.
 
 ---
-
-## 🏗️ Architecture Overview
-
-Our design follows the [Android App Architecture Guide](https://developer.android.com/topic/architecture).  
-
-![Architecture Overview](../assets/architecture_diagram.png)
-
-**Layers:**
-- **View Layer:** `MainActivity`, composables (SignIn, Home, Camera, PlantList, PlantDetails)
-- **Data Layer:** Firestore API, local cache, and repository pattern
-- **Navigation:** handled by a sealed `Screen` class and `NavHostApp`
-
-Full details 👉 [Architecture Diagram (M1)](./Architecture)
-
----
