@@ -31,7 +31,10 @@ We used Excalidraw to represent the layers (View, Data, and optional Domain) and
 
 - **Diagram link:** [👉 View Architecture Diagram](https://excalidraw.com/#json=XXXXX)
 - **Source file:** `architecture_m1.excalidraw`
-- **Preview:**  
+
+
+- **Preview:**
+<img width="1600" height="1094" alt="sample-schematic-diagram-features" src="https://github.com/user-attachments/assets/4204726f-ff75-4a24-8660-df666076ea75" />
   ![Architecture Diagram](../assets/architecture_diagram.png)
 
 **Layer breakdown:**
