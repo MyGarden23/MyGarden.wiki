@@ -43,8 +43,8 @@ We used Figma to represent the layers (View, Data, and optional Domain) and thei
 
 All user stories, epics, and Sprint tasks are managed through GitHub Projects.
 
-- **Product Backlog (PB):** [👉 View on GitHub Projects](https://github.com/MyGarden23/MyGarden/projects/1)
-- **Sprint Backlog (S3):** [👉 View on GitHub Projects](https://github.com/MyGarden23/MyGarden/projects/2)
+- **Product Backlog (PB):** [👉 View on GitHub Projects](https://github.com/orgs/MyGarden23/projects/1)
+- **Sprint Backlog (S3):** [👉 View on GitHub Projects](https://github.com/orgs/MyGarden23/projects/1)
 
 **Notes:**
 - The PB contains fully defined user stories for the first epic (Authentication & Plant Management).  
