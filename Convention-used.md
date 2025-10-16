@@ -1,5 +1,5 @@
-### Convention used
-#### - Creating a branch
+# Convention used
+## - Creating a branch
 feature/ → for new features or enhancements
 Example: feature/login-page
 
@@ -27,7 +27,7 @@ Example: release/v2.1.0
 experiment/ (or spike/) → for exploratory or proof-of-concept work
 Example: experiment/graphql-integration
 
-##### Guidelines:
+### Guidelines:
 
 Use lowercase letters and hyphens for readability.
 
@@ -35,7 +35,7 @@ Keep branch names short and descriptive (max ~4 words).
 
 If linked to a ticket/issue, include its ID (e.g., bugfix/456-crash-on-start).
 
-#### - Commmit messages
+## - Commmit messages
 Following these guidelines:
 
 https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#advanced-understanding-conventional-commits
