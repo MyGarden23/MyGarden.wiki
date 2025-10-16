@@ -72,7 +72,7 @@ All user stories, epics, and Sprint tasks are managed through GitHub Projects.
 
 A working, stable APK is produced by CI and can be downloaded from GitHub Actions artifacts.
 
-- **Workflow Run:** [👉 M1 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/XXXXXXXX)
+- **Workflow Run:** [👉 M1 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/18571343212)
 - **Release branch:** `release/M1`
 - **Notes:**  
   - The app boots correctly and includes a functional sign-in, plant list display, and photo upload flow.
