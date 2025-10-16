@@ -86,7 +86,7 @@ All Scrum documents are provided using the official Google Sheets templates and 
 - **Team Retrospective (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1390237767#gid=1390237767)
 - **Stand-Up Meeting (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1676475353#gid=1676475353)
 - **Individual Retrospectives:**
-  - Fabio:
+  - Fabio:[Google Sheet](https://docs.google.com/spreadsheets/d/1JNemP9HDUoUW81M9yT-Xi8r7wisOhybvfpfNj8XIvQE/edit?gid=327843989#gid=327843989)
   - Matteo Meyer:
   - Loann: [Google Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=1891566393#gid=1891566393)
   - Simon:
