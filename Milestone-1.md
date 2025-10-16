@@ -83,8 +83,8 @@ A working, stable APK is produced by CI and can be downloaded from GitHub Action
 
 All Scrum documents are provided using the official Google Sheets templates and shared with `swent-staff@dslab.org`.
 
-- **Team Retrospective (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/XXXXXXXXX)
-- **Stand-Up Meeting (S2 example):** [Google Sheet](https://docs.google.com/spreadsheets/d/YYYYYYYYY)
+- **Team Retrospective (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1390237767#gid=1390237767)
+- **Stand-Up Meeting (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1676475353#gid=1676475353)
 - **Individual Retrospectives:** Linked privately (one per member)
 
 > 📝 We highlight key lessons learned and improvement actions for Sprint 3.
