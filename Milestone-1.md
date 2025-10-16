@@ -85,7 +85,15 @@ All Scrum documents are provided using the official Google Sheets templates and 
 
 - **Team Retrospective (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1390237767#gid=1390237767)
 - **Stand-Up Meeting (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1676475353#gid=1676475353)
-- **Individual Retrospectives:** Linked privately (one per member)
+- **Individual Retrospectives:**
+  - Fabio:
+  - Matteo Meyer:
+  - Loann:
+  - Simon:
+  - Ulysse:
+  - Adrien:
+  - Matteo Ossipow: [Google Sheet](https://docs.google.com/spreadsheets/d/1NVb_tghl20pNKIpFSP6EBvby7ok-Ne5ZFGF7lSbvxI0/edit?gid=1487480240#gid=1487480240)
+
 
 > 📝 We highlight key lessons learned and improvement actions for Sprint 3.
 
