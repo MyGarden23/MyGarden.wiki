@@ -88,7 +88,7 @@ All Scrum documents are provided using the official Google Sheets templates and 
 - **Individual Retrospectives:**
   - Fabio:
   - Matteo Meyer:
-  - Loann:
+  - Loann: [Google Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=1891566393#gid=1891566393)
   - Simon:
   - Ulysse:
   - Adrien:
