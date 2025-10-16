@@ -61,7 +61,7 @@ All user stories, epics, and Sprint tasks are managed through GitHub Projects.
 
 | Tool | Status |
 |------|--------|
-| ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/android.yml)) |
+| ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
 | ✅ Test Coverage | 84% total line coverage |
 | ✅ End-to-End Test | Implemented (`AuthenticationTest.kt`) |
