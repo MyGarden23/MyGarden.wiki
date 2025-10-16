@@ -87,9 +87,9 @@ All Scrum documents are provided using the official Google Sheets templates and 
 - **Stand-Up Meeting (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1676475353#gid=1676475353)
 - **Individual Retrospectives:**
   - Fabio: [Google Sheet](https://docs.google.com/spreadsheets/d/1JNemP9HDUoUW81M9yT-Xi8r7wisOhybvfpfNj8XIvQE/edit?gid=327843989#gid=327843989)
-  - Matteo Meyer:
+  - Matteo Meyer: [Google Sheet](https://docs.google.com/spreadsheets/d/1JWWei3gKhpoO97xb30RIJkAkmwY55V6zkvbAVTAablE/edit?gid=281578822#gid=281578822)
   - Loann: [Google Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=1891566393#gid=1891566393)
-  - Simon:
+  - Simon: 
   - Ulysse: [Google Sheet](https://docs.google.com/spreadsheets/d/1MHyVZfn-_mycbNzNK7RYwqm43qJ_CA8z-LQMGRikUnU/edit?gid=2130954665#gid=2130954665)
   - Adrien: [Google Sheet](https://docs.google.com/spreadsheets/d/16aIdvZRV1-qwES5Zn9lKkd37HVh8ijhIIMfMDxhzMsI/edit?gid=907502054#gid=907502054)
   - Matteo Ossipow: [Google Sheet](https://docs.google.com/spreadsheets/d/1NVb_tghl20pNKIpFSP6EBvby7ok-Ne5ZFGF7lSbvxI0/edit?gid=1487480240#gid=1487480240)
