@@ -28,7 +28,6 @@ experiment/ (or spike/) → for exploratory or proof-of-concept work
 Example: experiment/graphql-integration
 
 ### Guidelines:
-
 Use lowercase letters and hyphens for readability.
 
 Keep branch names short and descriptive (max ~4 words).
@@ -37,7 +36,10 @@ If linked to a ticket/issue, include its ID (e.g., bugfix/456-crash-on-start).
 
 ## - Commmit messages
 Following these guidelines:
-
 https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#advanced-understanding-conventional-commits
 
 https://www.conventionalcommits.org/en/v1.0.0/
+
+## - PR description
+Follows this format:
+https://www.hackerone.com/blog/writing-great-pull-request-description
