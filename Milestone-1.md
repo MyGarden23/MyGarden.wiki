@@ -30,7 +30,7 @@ Our architecture follows the [Android App Architecture Guide](https://developer.
 We used Figma to represent the layers (View, Data, and optional Domain) and their dependencies.
 
 - **Preview:**
-<img width="363" height="136" alt="image" src="https://github.com/user-attachments/assets/28d1d744-a48c-4441-ab5b-ec5a5c5c0045" />
+<img width="657" height="207" alt="Capture d’écran 2025-10-17 à 08 40 10" src="https://github.com/user-attachments/assets/707ddfd6-042c-4f7a-90a8-ef465860a03f" />
 
 **Layer breakdown:**
 - **View Layer:** `MainActivity`, composables (e.g. `SignInScreen`, `PlantListScreen`)
