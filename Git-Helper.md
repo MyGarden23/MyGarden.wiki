@@ -4,9 +4,9 @@
 git checkout feature/my-branch
 
 ### 2. Update your local main branch
-git fetch origin main
-git checkout main
-git pull origin main
+* git fetch origin main
+* git checkout main
+* git pull origin main
 
 ### 3. Come back to your branch.
 git checkout feature/my-branch
