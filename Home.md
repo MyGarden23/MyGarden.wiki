@@ -21,7 +21,6 @@ Our goal is to combine a clean design, cloud synchronization, and ethical digita
 ## Epics
 
 The epics are regroupments of user stories defining abstract and general concepts that the app does or will implement. This helps developers staying in line with global and inter-dependent features to improve the app development without going in every directions at the same time. Here we present the epics for our MyGarden app, even though they are subjects to modifications if the team decides to change the way the app behaves.
-
 See the figma page [Wireframes](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=522-165&p=f&t=VqCTAor6yEHt31Ib-0) : for more information on how the user stories integrate these epics.
 
 ### 1. Plant care
