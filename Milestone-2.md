@@ -136,7 +136,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 
 **Next steps for M3:**
 - Upgrade plant health tracking (growth, watering, alerts)  
-- Integrate the Community Epic (feed, activities, friends, etc...)
+- Integrate the [Community Epic](https://github.com/MyGarden23/MyGarden/wiki#3-community) (feed, activities, friends, etc...)
 - Prepare final UX polish and performance optimization  
 
 ---
