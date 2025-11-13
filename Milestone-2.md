@@ -51,8 +51,8 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 
 ## ⚙️ CI / Tests / Code Quality
 
-- **Continuous Integration:** GitHub Actions (build, lint, unit + E2E tests)  
-- **Static Analysis:** SonarCloud (maintainability and code smells)  
+- **Continuous Integration:** GitHub Actions 
+- **Static Analysis:** SonarCloud
 - **Testing coverage:** ≥ 90% lines tested  
 - **End-to-end tests:** 2 functional E2E tests
 
@@ -61,7 +61,7 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 | ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
 | ✅ Test Coverage | 90% total line coverage |
-| ✅ End-to-End Tests | Implemented (`AuthenticationTest.kt`, `ProfileIntegrationTest.kt`) |
+| ✅ End-to-End Tests | Implemented (Focuses on Authentication and Profile) |
 
 **Highlights:**
 - Introduced **fake credential manager** for isolated auth testing  
