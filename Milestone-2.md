@@ -18,7 +18,7 @@ M2 evaluates your team’s ability to **autonomously deliver value**, **scale yo
 We updated our Figma prototype and system architecture to reflect the app’s current state after S3–S5 development.
 
 - **Figma version:** `M2`  
-- **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=0-1&t=IJNVtbzRuUhttoG6-1)
+- **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=522-166&p=f&t=uR6js3GoxyaLme2h-0)
 - **Description:**  
   The M2 Figma showcases the new **Profile**, **Plant Detail**, and **Progression** screens. Navigation flows now include authenticated routes and visual consistency with the MyGarden brand identity.
 
