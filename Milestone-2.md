@@ -107,7 +107,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
   - [Sprint 4 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
   - [Sprint 5 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
 - **Individual Retrospectives:**
-  - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
+  - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/1JNemP9HDUoUW81M9yT-Xi8r7wisOhybvfpfNj8XIvQE/edit?gid=1163499564#gid=1163499564)
   - Matteo Meyer – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Loann – [Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=406153298#gid=406153298)
   - Simon – [Sheet](https://docs.google.com/spreadsheets/d/1vd6KdiEq1wr5iFW-VizFEocYVB_AzqBnlQGA2wZK9vA/edit?gid=100392953#gid=100392953)
