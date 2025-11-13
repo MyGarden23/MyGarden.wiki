@@ -10,7 +10,7 @@ This page summarizes the deliverables for **Milestone M2**, covering Sprints **S
 M2 evaluates our team’s ability to **autonomously deliver value**, **scale our architecture**, and **maintain code quality** while integrating real features and cloud-based components.
 
 This Milestone sets the first completion of one of our epics : [Epic 2: Garden Owner](https://github.com/MyGarden23/MyGarden/wiki#2-garden-owner) 
-(see all epics below on [Product & Sprint Backlogs](https://github.com/MyGarden23/MyGarden/wiki/Milestone-2#-product--sprint-backlogs) chapter).
+\n(see all epics below on [Product & Sprint Backlogs](https://github.com/MyGarden23/MyGarden/wiki/Milestone-2#-product--sprint-backlogs) chapter).
 
 > 📅 **Deadline:** Friday 14.11.2025 – 08:45
 
