@@ -7,7 +7,7 @@ _Last updated: November 10, 2025_
 ## 🧭 Overview
 
 This page summarizes the deliverables for **Milestone M2**, covering Sprints **S3, S4, and S5**.  
-M2 evaluates your team’s ability to **autonomously deliver value**, **scale your architecture**, and **maintain code quality** while integrating real features and cloud-based components.
+M2 evaluates our team’s ability to **autonomously deliver value**, **scale your architecture**, and **maintain code quality** while integrating real features and cloud-based components.
 
 > 📅 **Deadline:** Friday 14.11.2025 – 08:45
 
