@@ -135,8 +135,8 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 - Consistent delivery of sprint increments with real user value  
 
 **Next steps for M3:**
-- Implement advanced plant health tracking (growth, watering, alerts)  
-- Add dashboard analytics for progression history  
+- Upgrade plant health tracking (growth, watering, alerts)  
+- Integrate the Community Epic (feed, activities, friends, etc...)
 - Prepare final UX polish and performance optimization  
 
 ---
