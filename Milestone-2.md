@@ -116,7 +116,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 | **Repository Pattern** | Introduced `PlantRepositoryBase` abstract class and Firestore implementation |
 | **Profile Module** | Added `ProfileRepositoryFirestore` and corresponding UI state |
 | **Camera & Storage** | Improved upload flow and error handling with Kotlin Coroutines |
-| **Notify User** | Created Pop-up (on app) & push notification (off app) to notify user given conditions |
+| **Notify User** | Created pop-up (on app) & push notification (off app) to notify user given conditions |
 | **Navigation** | Unified `AppNavHost` for authenticated and unauthenticated routes |
 | **Testing** | Added E2E and integration tests for profile and auth flows |
 | **Code Quality** | Reduced duplication, standardized KDoc, file structure and hard coded strings |
