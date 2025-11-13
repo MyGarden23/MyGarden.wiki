@@ -99,13 +99,13 @@ A stable, functional APK is generated automatically through the CI pipeline.
 All Scrum artifacts are maintained in the official SwEnt templates.
 
 - **Stand-Up Meetings (S3–S5):**
-  - [Sprint 3 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/.../edit)
-  - [Sprint 4 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/.../edit)
-  - [Sprint 5 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/.../edit)
+  - [Sprint 3 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1582626387#gid=1582626387)
+  - [Sprint 4 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=424998468#gid=424998468)
+  - [Sprint 5 Stand-Up Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1766937750#gid=1766937750)
 - **Team Retrospectives (S3–S5):**
-  - [Sprint 3 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
-  - [Sprint 4 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
-  - [Sprint 5 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
+  - [Sprint 3 Retrospective](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1659885609#gid=1659885609)
+  - [Sprint 4 Retrospective](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1351135393#gid=1351135393)
+  - [Sprint 5 Retrospective](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=296675734#gid=296675734)
 - **Individual Retrospectives:**
   - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Matteo Meyer – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
