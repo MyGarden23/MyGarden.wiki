@@ -125,7 +125,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 | **Camera & Storage** | Improved upload flow and error handling with Kotlin Coroutines |
 | **Navigation** | Unified `AppNavHost` for authenticated and unauthenticated routes |
 | **Testing** | Added E2E and integration tests for profile and auth flows |
-| **Code Quality** | Reduced duplication, standardized KDoc and file structure |
+| **Code Quality** | Reduced duplication, standardized KDoc, file structure and hard coded strings |
 
 ---
 
