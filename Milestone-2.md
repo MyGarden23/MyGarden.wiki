@@ -26,7 +26,7 @@ We updated our Figma prototype and system architecture to reflect at least the a
   The M2 Figma showcases the **Wireframes**, **Testing**, and **Mockup** screens. Navigation flows now include authenticated routes and visual consistency with the MyGarden brand identity.
 
 **Architecture diagram:**
-<img width="657" height="207" alt="Architecture M2" src="https://github.com/user-attachments/assets/XXX" />
+<img width="876" height="315" alt="Architecture Diagram M2" src="https://github.com/user-attachments/assets/12b4b99b-2709-42f8-9cff-a0ae6f8ca6e6" />
 
 **Main updates since M1:**
 - Added **ProfileRepository** (Firebase integration)
