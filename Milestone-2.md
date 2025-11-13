@@ -15,7 +15,7 @@ M2 evaluates our team’s ability to **autonomously deliver value**, **scale you
 
 ## 🎨 Figma & Architecture Diagram
 
-We updated our Figma prototype and system architecture to reflect the app’s current state after S3–S5 development.
+We updated our Figma prototype and system architecture to reflect at least the app’s current state after S3–S5 development.
 
 - **Figma version:** `M2`  
 - **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=522-166&p=f&t=uR6js3GoxyaLme2h-0)
