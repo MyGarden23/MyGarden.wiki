@@ -114,7 +114,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
   - Simon – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Ulysse – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Adrien – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
-  - Matteo Ossipow – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
+  - Matteo Ossipow – [Sheet](https://docs.google.com/spreadsheets/d/1NVb_tghl20pNKIpFSP6EBvby7ok-Ne5ZFGF7lSbvxI0/edit?gid=890380781#gid=890380781)
 
 ---
 
