@@ -107,12 +107,12 @@ All Scrum artifacts are maintained in the official SwEnt templates.
   - [Sprint 4 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
   - [Sprint 5 Retrospective](https://docs.google.com/spreadsheets/d/.../edit)
 - **Individual Retrospectives:**
-  - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/1JNemP9HDUoUW81M9yT-Xi8r7wisOhybvfpfNj8XIvQE/edit?gid=1163499564#gid=1163499564)
+  - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Matteo Meyer – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Loann – [Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=406153298#gid=406153298)
   - Simon – [Sheet](https://docs.google.com/spreadsheets/d/1vd6KdiEq1wr5iFW-VizFEocYVB_AzqBnlQGA2wZK9vA/edit?gid=100392953#gid=100392953)
   - Ulysse – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
-  - Adrien – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
+  - Adrien – [Sheet](https://docs.google.com/spreadsheets/d/16aIdvZRV1-qwES5Zn9lKkd37HVh8ijhIIMfMDxhzMsI/edit?gid=907502054#gid=907502054)
   - Matteo Ossipow – [Sheet](https://docs.google.com/spreadsheets/d/1NVb_tghl20pNKIpFSP6EBvby7ok-Ne5ZFGF7lSbvxI0/edit?gid=890380781#gid=890380781)
 
 ---
