@@ -20,7 +20,7 @@ We updated our Figma prototype and system architecture to reflect at least the a
 - **Figma version:** `M2`  
 - **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=522-166&p=f&t=uR6js3GoxyaLme2h-0)
 - **Description:**  
-  The M2 Figma showcases the new **Profile**, **Plant Detail**, and **Progression** screens. Navigation flows now include authenticated routes and visual consistency with the MyGarden brand identity.
+  The M2 Figma showcases the **Wireframes**, **Testing**, and **Mockup** screens. Navigation flows now include authenticated routes and visual consistency with the MyGarden brand identity.
 
 **Architecture diagram:**
 <img width="657" height="207" alt="Architecture M2" src="https://github.com/user-attachments/assets/XXX" />
