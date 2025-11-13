@@ -28,7 +28,7 @@ We updated our Figma prototype and system architecture to reflect at least the a
 **Main updates since M1:**
 - Added **ProfileRepository** (Firebase integration)
 - Added **PlantRepository** with Firestore + Storage support
-- Added **Domain layer** for plant health and progression logic
+- Added plant's health status continuous update & notified user logic
 - Improve navigation new screens
 
 ---
