@@ -61,7 +61,6 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 | ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
 | ✅ Test Coverage | 90% total line coverage |
-| ✅ End-to-End Tests | Implemented (Focuses on Authentication and Profile) |
 
 **Highlights:**
 - Introduced **fake credential manager** for isolated auth testing  
