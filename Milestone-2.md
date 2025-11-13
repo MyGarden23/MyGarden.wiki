@@ -37,8 +37,7 @@ We updated our Figma prototype and system architecture to reflect at least the a
 
 All user stories, epics, and Sprint tasks are managed in our GitHub Project board.
 
-- **Product Backlog (PB):** [👉 View on GitHub Projects](https://github.com/orgs/MyGarden23/projects/1)
-- **Sprint 6 Backlog (S6):** [👉 View on GitHub Projects](https://github.com/orgs/MyGarden23/projects/1)
+- **Product Backlog (PB) & Sprint 6 Backlog (S6)** [👉 View on GitHub Projects](https://github.com/orgs/MyGarden23/projects/1)
 
 **Notes:**
 - PB updated with new epics:  
