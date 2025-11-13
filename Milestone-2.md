@@ -41,9 +41,9 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 
 **Notes:**
 - PB updated with new epics:  
-  1. **Profile Management & Authentication Flow**  
-  2. **Plant Ownership & Care Progression**  
-  3. **User Dashboard (Progression Overview)**  
+  1. **Plant care**(https://github.com/MyGarden23/MyGarden/wiki#1-plant-care)  
+  2. **Garden owner**(https://github.com/MyGarden23/MyGarden/wiki#2-garden-owner)
+  3. **Community**(https://github.com/MyGarden23/MyGarden/wiki#3-community)
 - Each story includes acceptance criteria and estimated effort.
 - Sprint 6 backlog is fully assigned and prioritized.
 
