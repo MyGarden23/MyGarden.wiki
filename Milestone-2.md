@@ -54,21 +54,20 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 
 - **Continuous Integration:** GitHub Actions (build, lint, unit + E2E tests)  
 - **Static Analysis:** SonarCloud (maintainability and code smells)  
-- **Testing coverage:** ≥ 85% lines tested  
+- **Testing coverage:** ≥ 90% lines tested  
 - **End-to-end tests:** 2 functional E2E tests
 
 | Tool | Status |
 |------|--------|
 | ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
-| ✅ Test Coverage | 85% total line coverage |
+| ✅ Test Coverage | 90% total line coverage |
 | ✅ End-to-End Tests | Implemented (`AuthenticationTest.kt`, `ProfileIntegrationTest.kt`) |
 
 **Highlights:**
 - Introduced **fake credential manager** for isolated auth testing  
 - Implemented **repository-layer tests** for Firestore interactions  
-- Integrated **Jacoco 0.8.11** reports in CI  
-- Reduced CI runtime from ~16 to ~11 minutes  
+- Integrated **Jacoco 0.8.11** reports in CI   
 
 ---
 
@@ -111,7 +110,7 @@ All Scrum artifacts are maintained in the official SwEnt templates.
   - Fabio – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Matteo Meyer – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Loann – [Sheet](https://docs.google.com/spreadsheets/d/1JgMAUYCvO1f_A7rmzc8N2GJ8sCUTVvtKi0CiUxBPwrk/edit?gid=406153298#gid=406153298)
-  - Simon – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
+  - Simon – [Sheet](https://docs.google.com/spreadsheets/d/1vd6KdiEq1wr5iFW-VizFEocYVB_AzqBnlQGA2wZK9vA/edit?gid=100392953#gid=100392953)
   - Ulysse – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Adrien – [Sheet](https://docs.google.com/spreadsheets/d/.../edit)
   - Matteo Ossipow – [Sheet](https://docs.google.com/spreadsheets/d/1NVb_tghl20pNKIpFSP6EBvby7ok-Ne5ZFGF7lSbvxI0/edit?gid=890380781#gid=890380781)
