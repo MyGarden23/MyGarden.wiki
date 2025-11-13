@@ -97,8 +97,8 @@ A stable, functional APK is generated automatically through the CI pipeline.
 
 All Scrum artifacts are maintained in the official SwEnt templates.
 
-- **Team Retrospective (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=1390237767#gid=1390237767)
-- **Stand-Up Meeting (S2):** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1676475353#gid=1676475353)
+- **Team Retrospective:** [Google Sheet](https://docs.google.com/spreadsheets/d/1D77pkKW6xVmX8drwTWqoPyzJuuuL8lGTlBF9eDvPndY/edit?gid=296675734#gid=296675734)
+- **Stand-Up Meeting :** [Google Sheet](https://docs.google.com/spreadsheets/d/1lyJsIxaicAXNrYnxP5_g7Cqf5qDeKppgzzRQ-OBFqJU/edit?gid=1766937750#gid=1766937750)
 - **Individual Retrospectives:**
   - Fabio: [Google Sheet](https://docs.google.com/spreadsheets/d/1JNemP9HDUoUW81M9yT-Xi8r7wisOhybvfpfNj8XIvQE/edit?gid=327843989#gid=327843989)
   - Matteo Meyer: [Google Sheet](https://docs.google.com/spreadsheets/d/1JWWei3gKhpoO97xb30RIJkAkmwY55V6zkvbAVTAablE/edit?gid=281578822#gid=281578822)
