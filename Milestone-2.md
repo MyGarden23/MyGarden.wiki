@@ -77,7 +77,7 @@ All user stories, epics, and Sprint tasks are managed in our GitHub Project boar
 
 A stable, functional APK is generated automatically through the CI pipeline.
 
-- **Workflow Run:** [👉 M2 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/19354139265)
+- **Workflow Run:** [👉 M2 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/19357269235)
 - **Release branch:** `release/M2`
 - **Features included:**
   - ✅ Firebase Authentication & Firestore integration  
