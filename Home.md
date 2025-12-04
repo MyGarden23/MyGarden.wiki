@@ -41,8 +41,8 @@ This epic represents the needs of the users on how to manage their respective ga
 ### 3. Community
 This epic would allow the users to interact with each other and see other’s progression. This includes
 
-- earning achivements to show to other users how much they progress
-- being able to add friends
+- earning achievements to show to other users how much they progress
+- being able to request and add friends
 - seeing their friend’s garden
 - clicking on others plants to see more infos
 - having a feed displaying all of their friends recent activities
