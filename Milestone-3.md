@@ -25,19 +25,23 @@ This milestone validates our ability to:
 
 ## 🎨 Figma & Architecture Diagram
 
-We updated our Figma prototype and system architecture to reflect at least the app’s current state after S3–S5 development.
+We updated our Figma prototype and system architecture to reflect the final state of the application at the end of S9, with last consistency checks performed during the release sprint (S10).
 
 - **Figma version:** `M3`  
 - **Access link:** [👉 View on Figma](https://www.figma.com/design/3iAjAd0sxYwH84R5g7eaNu/MyGarden?node-id=522-166&p=f&t=uR6js3GoxyaLme2h-0)
 - **Description:**  
-  The M3 Figma includes final **wireframes**, **UI flows**, and **interaction states**, reflecting the app as delivered in the release APK.
-It covers authenticated navigation, offline scenarios, plant management, community interactions, and profile features.
+The M3 Figma includes final **wireframes**, **UI flows**, and **interaction states**, aligned with the release APK. It covers plant management, offline scenarios, community features (friends, feed, activities), profile creation, achievements, and notifications.
 
 **Architecture diagram:**
 <img width="876" height="315" alt="Architecture Diagram M2" src="https://github.com/user-attachments/assets/12b4b99b-2709-42f8-9cff-a0ae6f8ca6e6" />
 
 **Main updates since M2:**
-- To complete
+- Added full **Community flows** (friends, friend requests, feed, activities)
+- Added **Achievements system** (backend + UI)
+- Finalized **offline mode** across Garden, Profile, Achievements and Community
+- Improved **notifications** (friend requests, permissions workflow)
+- UI/UX refinements on plant info, profile, feed and settings screens
+- Final navigation consistency pass (including device back button behavior)
 
 ---
 
@@ -52,6 +56,8 @@ All work items were tracked using GitHub Projects throughout Sprints S6–S10.
   2. [**Garden owner**](https://github.com/MyGarden23/MyGarden/wiki#2-garden-owner)
   3. [**Community**](https://github.com/MyGarden23/MyGarden/wiki#3-community)
 - Each epic is implemented end-to-end, with depth and complexity aligned with SwEnt expectations
+- Sprint S10 was used as a **release sprint**, focusing on final integration, UX consistency, test coverage improvements, and documentation.
+
 
 ---
 
@@ -67,8 +73,13 @@ All work items were tracked using GitHub Projects throughout Sprints S6–S10.
 | ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
 | ✅ Test Coverage | 90% total line coverage |
-| ✅ End-to-End Test | 2 E2E Tests on Core and Full user journey|
+| ✅ End-to-End Test | 4 E2E Tests on Core and Full user journey|
  
+**Testing highlights:**
+- End-to-end tests for the **Garden Owner epic**
+- End-to-end tests for the ** Community epic**
+- Deterministic E2E tests reused and extended from M1/M2
+- CI heap size and performance optimizations for test stability
 ---
 
 ## 📱 Working APK (M3)
@@ -83,6 +94,8 @@ The final release APK is generated automatically via CI.
 * ✅ Camera sensor usage (photo capture & upload)
 * ✅ Plant health tracking & alerts
 * ✅ Community & social interactions
+
+- The APK is considered the **primary evaluation artifact** for Milestone M3.
 
 ---
 
@@ -115,19 +128,26 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 ## 💻 Implementation Highlights
 
 | Area | Description |
-|------|--------------|
-| **Repository Pattern** | Introduced `PlantRepositoryBase` abstract class and Firestore implementation |
-| **Profile Module** | Added `ProfileRepositoryFirestore` and corresponding UI state |
-| **Camera & Storage** | Improved upload flow and error handling with Kotlin Coroutines |
-| **Notify User** | Created pop-up (on app) & push notification (off app) to notify user given conditions |
-| **Navigation** | Unified `AppNavHost` for authenticated and unauthenticated routes |
-| **Testing** | Added E2E and integration tests for profile and auth flows |
-| **Code Quality** | Reduced duplication, standardized KDoc, file structure and hard coded strings |
+|------|-------------|
+| **Community Epic** | Friends, friend requests, feed, activities, garden access |
+| **Achievements** | Backend logic and dedicated UI screen |
+| **Offline Mode** | Consistent offline-first behavior across main features |
+| **Notifications** | Friend request notifications & permission workflow |
+| **Garden Sharing** | Access to friends’ gardens with restricted actions |
+| **Navigation** | Improved flows, back button consistency, deep navigation |
+| **CI & Quality** | Sonar fixes, CI speed improvements, heap size tuning |
+| **Testing** | Added and extended E2E tests for core epics |
+| **UI/UX** | Visual consistency, plant info redesign, profile improvements |
+
 
 
 ---
 
 > **M3 Summary:**  
-> The team successfully delivered a complete, cloud-enabled, offline-capable Android application with strong code quality, robust testing, and meaningful user value. MyGarden is ready to be used by real users..
+> Over the last five sprints, the team delivered a complete, cloud-enabled,
+> offline-capable Android application implementing multiple meaningful epics.
+> MyGarden demonstrates strong code quality, robust CI/testing practices,
+> and a polished user experience, and is ready to be used by real users.
+
 
 ---
