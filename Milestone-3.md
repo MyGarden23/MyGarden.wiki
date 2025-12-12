@@ -77,7 +77,7 @@ All work items were tracked using GitHub Projects throughout Sprints S6–S10.
  
 **Testing highlights:**
 - End-to-end tests for the **Garden Owner epic**
-- End-to-end tests for the ** Community epic**
+- End-to-end tests for the **Community epic**
 - Deterministic E2E tests reused and extended from M1/M2
 - CI heap size and performance optimizations for test stability
 ---
