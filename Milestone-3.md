@@ -143,81 +143,20 @@ All Scrum artifacts are maintained in the official SwEnt templates.
 
 ---
 
-## Getting Started
 
-### Prerequisites
+## How It Works
 
-Before you begin, ensure you have the following installed:
+MyGarden uses a simple yet effective workflow to help you care for your plants:
 
-•⁠  ⁠*Android Studio* Iguana | 2023.2.1 or later
-•⁠  ⁠*JDK* 11 or later
-•⁠  ⁠*Android SDK* (API level 28-34)
-•⁠  ⁠*Git*
-•⁠  ⁠*Firebase CLI* (for cloud functions)
-•⁠  ⁠*Python 3.9+* (for cloud functions development)
-
-### Installation
-
-1.⁠ ⁠*Clone the repository*
-   ⁠ bash
-   git clone https://github.com/MyGarden23/MyGarden.git
-   cd MyGarden
-    ⁠
-
-2.⁠ ⁠*Open in Android Studio*
-    - Launch Android Studio
-    - Select "Open an Existing Project"
-    - Navigate to the cloned directory
-
-3.⁠ ⁠*Configure API Keys*
-
-   Create a ⁠ local.properties ⁠ file in the project root:
-   ⁠ properties
-   sdk.dir=/path/to/your/Android/Sdk
-   PLANTNET_API_KEY=your_plantnet_api_key_here
-    ⁠
-
-   Get a free PlantNet API key from: https://my.plantnet.org/
-
-4.⁠ ⁠*Setup Firebase*
-
-   See [Firebase Setup](#-firebase-setup) section below for detailed instructions.
-
-5.⁠ ⁠*Sync Gradle*
-   ⁠ bash
-   ./gradlew build
-    ⁠
-
-6.⁠ ⁠*Run the app*
-    - Connect an Android device or start an emulator
-    - Click "Run" in Android Studio
-    - Or use command line:
-      ⁠ bash
-      ./gradlew installDebug
-       ⁠
-
-### Quick Start Commands
-####  Build debug APK
-./gradlew assembleDebug
-
-#### Run unit tests
-./gradlew testDebugUnitTest
-
-#### Run instrumented tests
-./gradlew connectedDebugAndroidTest
-
-#### Generate code coverage report
-./gradlew jacocoTestReport
-
-#### Run code formatter
-./gradlew ktfmtFormat
-
-#### Build release APK (requires signing config)
-./gradlew assembleRelease
- ⁠
+1. **Add Your Plants** - Use the camera to identify plant species or manually enter details with
+   custom watering schedules
+2. **Track Health** - The app automatically calculates plant health based on your watering history
+   and sends reminders when needed
+3. **Stay Connected** - Share your garden with friends, earn achievements, and compete on the
+   leaderboard
+4. **Get Smart Tips** - Receive AI-powered care recommendations tailored to your specific plants
 
 ---
-
 
 > **M3 Summary:**  
 > Over the last five sprints, the team delivered a complete, cloud-enabled,
