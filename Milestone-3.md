@@ -73,7 +73,7 @@ All work items were tracked using GitHub Projects throughout Sprints S6–S10.
 
 | Tool | Status |
 |------|--------|
-| ✅ CI Workflow | Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
+| ✅ CI Workflow | Latest CI on main and release branch are Passing ([View Workflow Run](https://github.com/MyGarden23/MyGarden/actions/workflows/ci.yml)) |
 | ✅ SonarCloud Analysis | [View Dashboard](https://sonarcloud.io/project/overview?id=MyGarden23_MyGarden) |
 | ✅ Test Coverage | 90% total line coverage |
 | ✅ End-to-End Test | 4 E2E Tests on Core and Full user journey|
