@@ -101,7 +101,7 @@ The final release APK is generated automatically via CI.
 
 ## ☁️ Cloud & Sensors Integration
 
-- **Cloud Service:** Firebase (Auth, Firestore, Storage)  
+- **Cloud Service:** Firebase (Auth, Firestore, Storage and Functions)  
 - **Phone Sensor:** Camera (photo capture and upload)  
 - **Authentication:** Google Sign-In integrated with FirebaseAuth  
 - **Offline support:** Local persistence.
