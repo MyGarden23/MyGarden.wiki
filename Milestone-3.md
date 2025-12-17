@@ -33,6 +33,7 @@ We updated our Figma prototype and system architecture to reflect the final stat
 The M3 Figma includes final **wireframes**, **UI flows**, and **interaction states**, aligned with the release APK. It covers plant management, offline scenarios, community features (friends, feed, activities), profile creation, achievements, and notifications.
 
 **Architecture diagram:**
+
 <img width="1296" height="401" alt="Architecture Diagram M3" src="https://github.com/user-attachments/assets/2910c1e4-38d2-4304-a762-774040abe1f4" />
 
 
