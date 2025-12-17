@@ -85,7 +85,7 @@ All work items were tracked using GitHub Projects throughout Sprints S6–S10.
 ## 📱 Working APK (M3)
 
 The final release APK is generated automatically via CI.
-- **Workflow Run:** [👉 M3 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/19357269235)
+- **Workflow Run:** [👉 M3 Build Artifacts](https://github.com/MyGarden23/MyGarden/actions/runs/20300072758)
 - **Release branch:** `release/M3`
 - **Features included:**
 * ✅ Multi-user authentication (Firebase Auth)
