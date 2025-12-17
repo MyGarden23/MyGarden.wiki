@@ -37,6 +37,7 @@ The M3 Figma includes final **wireframes**, **UI flows**, and **interaction stat
 <img width="1296" height="401" alt="Architecture Diagram M3" src="https://github.com/user-attachments/assets/2910c1e4-38d2-4304-a762-774040abe1f4" />
 
 
+
 **Main updates since M2:**
 - Added full **Community flows** (friends, friend requests, feed, activities)
 - Added **Achievements system** (backend + UI)
